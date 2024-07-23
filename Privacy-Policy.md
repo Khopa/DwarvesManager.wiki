@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## Introduction
 
 Thank you for choosing to use Dwarves Manager.
